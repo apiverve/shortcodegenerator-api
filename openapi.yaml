@@ -29,7 +29,9 @@ paths:
           schema:
             type: integer
           required: false
-          description: Number of codes to generate
+          description: >-
+            Number of codes to generate. Codes are unique within one response;
+            uniqueness across calls is up to you
           example: 5
         - name: length
           in: query
@@ -43,7 +45,9 @@ paths:
           schema:
             type: string
           required: false
-          description: Character set
+          description: >-
+            Character set. uppercase is A-Z and 0-9; unambiguous is uppercase
+            without 0, O, 1, I or L, for printed vouchers people retype
           example: alphanumeric
       responses:
         '200':
