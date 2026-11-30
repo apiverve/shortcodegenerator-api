@@ -11,7 +11,7 @@ namespace APIVerve.API.ShortCodeGenerator
     public class ShortCodeGeneratorQueryOptions
     {
         /// <summary>
-        /// Number of codes to generate
+        /// Number of codes to generate. Codes are unique within one response; uniqueness across calls is up to you
         /// </summary>
         [JsonProperty("count")]
         public int? Count { get; set; }
@@ -23,7 +23,7 @@ namespace APIVerve.API.ShortCodeGenerator
         public int? Length { get; set; }
 
         /// <summary>
-        /// Character set
+        /// Character set. uppercase is A-Z and 0-9; unambiguous is uppercase without 0, O, 1, I or L, for printed vouchers people retype
         /// </summary>
         [JsonProperty("charset")]
         public string Charset { get; set; }
