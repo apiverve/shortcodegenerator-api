@@ -49,9 +49,9 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/shortcodegenerator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [count] - Number of codes to generate [min: 1, max: 100]
+/// * [count] - Number of codes to generate. Codes are unique within one response; uniqueness across calls is up to you [min: 1, max: 100]
 /// * [length] - Length of each code [min: 4, max: 32]
-/// * [charset] - Character set
+/// * [charset] - Character set. uppercase is A-Z and 0-9; unambiguous is uppercase without 0, O, 1, I or L, for printed vouchers people retype
 class ShortcodegeneratorClient {
   final String apiKey;
   final String baseUrl;
